@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+vaani_saathi.db
+output.wav
+.venv/
+venv/
